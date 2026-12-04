@@ -1,0 +1,42 @@
+{
+  "name": "icp-beian-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server and CLI for querying China MIIT ICP filing records (beian.miit.gov.cn).",
+  "bin": {
+    "icp-beian-mcp": "./server.mjs",
+    "icp-beian": "./cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/test.mjs",
+    "test:mcp": "node test/mcp-smoke.mjs baidu.com"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "pngjs": "^7.0.0",
+    "undici": "^7.0.0",
+    "zod": "^4.6.7"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "icp",
+    "beian",
+    "miit",
+    "dsh",
+    "model-context-protocol"
+  ],
+  "author": "XWisN1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/XWisN1/icp-beian-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/XWisN1/icp-beian-mcp/issues"
+  },
+  "homepage": "https://github.com/XWisN1/icp-beian-mcp"
+}

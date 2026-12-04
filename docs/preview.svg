@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" rx="20" fill="#f3f6fc"/>
+  <rect x="40" y="64" width="200" height="172" rx="16" fill="#ffffff" stroke="#cdd8e8" stroke-width="2"/>
+  <rect x="60" y="86" width="120" height="12" rx="6" fill="#dce6f5"/>
+  <rect x="60" y="110" width="156" height="10" rx="5" fill="#e8eef8"/>
+  <rect x="60" y="130" width="140" height="10" rx="5" fill="#e8eef8"/>
+  <rect x="60" y="150" width="160" height="10" rx="5" fill="#e8eef8"/>
+  <rect x="60" y="180" width="82" height="28" rx="14" fill="#2b5fa8"/>
+  <text x="101" y="199" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#ffffff" text-anchor="middle">query_icp</text>
+  <path d="M252 150h56" stroke="#93a9c8" stroke-width="3" stroke-linecap="round"/>
+  <path d="m300 142 12 8-12 8" fill="none" stroke="#93a9c8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="328" y="56" width="272" height="188" rx="16" fill="#ffffff" stroke="#cdd8e8" stroke-width="2"/>
+  <path d="M328 88h272" stroke="#cdd8e8" stroke-width="2"/>
+  <circle cx="346" cy="72" r="4" fill="#c4553f"/>
+  <circle cx="360" cy="72" r="4" fill="#c99a3f"/>
+  <circle cx="374" cy="72" r="4" fill="#3f935f"/>
+  <text x="348" y="116" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" fill="#1f3f6d">baidu.com</text>
+  <text x="348" y="140" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#4a5f7d">京ICP证030173号-1</text>
+  <text x="348" y="162" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#4a5f7d">北京百度网讯科技有限公司</text>
+  <text x="348" y="184" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#4a5f7d">企业 · 2019-05-16</text>
+  <rect x="348" y="204" width="94" height="22" rx="11" fill="#eaf2ff"/>
+  <text x="395" y="219" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#2b5fa8" text-anchor="middle">312 related</text>
+</svg>
