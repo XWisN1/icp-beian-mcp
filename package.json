@@ -1,6 +1,6 @@
 {
   "name": "icp-beian-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "MCP server and CLI for querying China MIIT ICP filing records (beian.miit.gov.cn).",
@@ -11,7 +11,7 @@
   "scripts": {
     "start": "node server.mjs",
     "test": "node test/test.mjs",
-    "test:mcp": "node test/mcp-smoke.mjs baidu.com"
+    "test:list": "node test/list-tools.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.20.0",
@@ -22,6 +22,7 @@
   "engines": {
     "node": ">=20"
   },
+  "license": "MIT",
   "keywords": [
     "mcp",
     "icp",

@@ -28,6 +28,7 @@
 - `include_related` 列出同一主体名下的其他备案；
 - 支持网站 / APP / 小程序 / 快应用四种服务类型；
 - 支持分页；
+- 显式声明 MCP 工具注解（`readOnlyHint` / `destructiveHint` / `idempotentHint` / `openWorldHint`），适配 MCP 目录和宿主的权限提示；
 - MCP stdio 服务 + 命令行两种用法。
 
 ## 要求
@@ -168,12 +169,15 @@ node server.mjs
 | `lib/format.mjs` | 中文摘要与 JSON 输出 |
 | `lib/proxy.mjs` | 可选代理支持（`HTTPS_PROXY`） |
 | `test/test.mjs` | 单元测试 + 可选联网测试 |
+| `test/list-tools.mjs` | 校验 `query_icp` 的四个工具注解 |
 | `test/mcp-smoke.mjs` | 通过真实 MCP 协议调用 `query_icp` |
+| `LICENSE` | MIT License |
 
 ## 测试
 
 ```bash
 node test/test.mjs
+node test/list-tools.mjs
 ICP_NETWORK_TEST=1 node test/test.mjs
 node test/mcp-smoke.mjs baidu.com
 ```
@@ -187,4 +191,4 @@ node test/mcp-smoke.mjs baidu.com
 
 ## License
 
-未指定 License。使用前请自行确认当地法律法规与站点条款。
+[MIT](LICENSE)。使用前请自行确认当地法律法规与站点条款。

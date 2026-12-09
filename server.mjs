@@ -11,7 +11,7 @@ import { z } from 'zod';
 import { IcpClient } from './lib/client.mjs';
 import { formatResult } from './lib/format.mjs';
 
-const VERSION = '1.0.0';
+const VERSION = '1.1.0';
 const verbose = process.env.ICP_DEBUG === '1';
 const client = new IcpClient({ verbose });
 
@@ -38,6 +38,14 @@ server.registerTool(
       '查询域名、单位名称或备案号在工信部备案系统中的公开记录。' +
       '返回服务备案号、主体备案号、主办单位名称、主办单位性质、审核日期等字段；' +
       'include_details=true 时额外请求详情接口，include_related=true 时列出同一主体名下的其他备案。',
+    // Explicit hints let MCP hosts show permission prompts and pass
+    // directory checks that require all four boolean annotations.
+    annotations: {
+      readOnlyHint: true,
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: true,
+    },
     inputSchema: {
       query: z
         .string()
