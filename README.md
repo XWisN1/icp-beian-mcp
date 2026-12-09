@@ -4,6 +4,8 @@
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/xwisn1-icp-beian-mcp-vmdepw?v=f4f4b5e0f3e42ad65e574945cd3962a6&variant=verified)](https://m8ven.ai/mcp/xwisn1-icp-beian-mcp-vmdepw?s=readme)
 
+M8ven Verified Publisher · Live Monitored via the read-only M8ven GitHub App.
+
 查询中国工信部 ICP/IP/域名信息备案管理系统公开数据的 MCP（stdio）服务与 CLI。输入域名、单位名称或备案号，返回备案号、主办单位、单位性质、审核日期、网站域名等；可选详情和同一备案主体名下的其他备案。
 
 > 本项目来自一次真实的浏览器抓包实践。开发过程记录在博客：
